@@ -1,0 +1,1 @@
+import{R as i}from"./DTb_Q7bc.js";import{t as o}from"./D_Q8Klnq.js";var t=i("position",()=>{const i=o({prefix:"position",defaultFixedWidth:300});return{...i,visible:i.visible,positionBoundingRect:i.boundingRect}});export{t};
