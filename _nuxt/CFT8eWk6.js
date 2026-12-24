@@ -1,0 +1,2 @@
+//# allFunctionsCalledOnLoad
+import{Ii as e,Qt as t,Vi as n,Z as r,yr as i}from"./BptL_bZj.js";function a(e){let n=t(),r=i().walletsForChain(e);return n.evmAddress&&(!r.length||r.includes(n.evmAddress))?n.evmAddress:r[0]||n.evmAddress||``}function o(e){let n=t(),r=a(e);return(n.walletList?.find?.(e=>e.evmAddress===r))?.addresses?.find?.(t=>t?.chain===e)?.address||n.userInfo?.addresses?.find?.(t=>t?.chain===e)?.address||``}function s(i,a){return a&&t().walletList?.find?.(t=>n(e(i,t?.addresses)?.address,a,i)||r(i)&&n(t?.evmAddress,a,i))?.name||``}export{o as n,a as r,s as t};
